@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>科技前沿每日简报 · 2026-12-17</title>
+<style>
+:root{
+  --bg:#f5f7fa; --card:#ffffff; --text:#1f2937; --muted:#6b7280;
+  --accent:#1a73e8; --border:#e5e7eb; --badge:#eef2ff; --badge-text:#4338ca;
+  --tagbg:#f3f4f6; --shadow:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1115; --card:#181b21; --text:#e5e7eb; --muted:#9ca3af;
+         --border:#272b33; --badge:#1e2333; --badge-text:#a5b4fc;
+         --tagbg:#232830; --shadow:0 1px 3px rgba(0,0,0,.5); }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text); line-height:1.7;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei",sans-serif;
+  padding:0 0 48px; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{
+  background:linear-gradient(135deg,var(--accent) 0%,#6366f1 100%);
+  color:#fff;padding:34px 0 28px;margin-bottom:22px;
+}
+header .wrap{display:flex;flex-direction:column;gap:6px}
+.brand{font-size:13px;letter-spacing:.14em;opacity:.9;text-transform:uppercase}
+h1{font-size:26px;font-weight:700;letter-spacing:-.01em}
+.sub{font-size:14px;opacity:.92}
+.meta-bar{
+  display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+  font-size:13px;color:var(--muted);margin-bottom:18px
+}
+.pill{background:var(--tagbg);border-radius:999px;padding:4px 11px;font-size:12px}
+.pill.warn{background:#fef3c7;color:#92400e}
+@media (prefers-color-scheme: dark){ .pill.warn{background:#3b2f10;color:#fcd34d} }
+.list{display:flex;flex-direction:column;gap:12px}
+.card{
+  background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:16px 18px;box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent)}
+.card-top{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+.rank{
+  flex:0 0 auto;width:24px;height:24px;border-radius:7px;background:var(--accent);color:#fff;
+  font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  margin-top:2px
+}
+.title{font-size:16.5px;font-weight:600;line-height:1.5;flex:1}
+.title a{color:inherit;text-decoration:none}
+.title a:hover{color:var(--accent);text-decoration:underline}
+.summary{color:var(--text);font-size:14.5px;opacity:.92;margin:2px 0 10px}
+.foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--muted)}
+.badge{background:var(--badge);color:var(--badge-text);border-radius:6px;padding:2px 8px;font-weight:600}
+.tag{background:var(--tagbg);border-radius:6px;padding:2px 8px}
+footer{
+  margin-top:32px;padding-top:18px;border-top:1px solid var(--border);
+  font-size:12.5px;color:var(--muted);text-align:center
+}
+.empty{text-align:center;padding:40px 0;color:var(--muted)}
+.sources{font-size:12.5px;color:var(--muted);margin-top:6px}
+.sources .fail{color:#b91c1c}
+@media (prefers-color-scheme: dark){ .sources .fail{color:#f87171} }
+a.plain{color:var(--accent);text-decoration:none}
+a.plain:hover{text-decoration:underline}
+a{color:inherit;text-decoration:none}
+.tip{
+  background:var(--card);border:1px dashed var(--border);border-radius:10px;
+  padding:10px 14px;font-size:12.5px;color:var(--muted);margin-bottom:14px
+}
+.purl{
+  margin-top:8px;font-size:11.5px;color:var(--muted);word-break:break-all;
+  background:var(--tagbg);border-radius:6px;padding:6px 8px;user-select:all;
+  -webkit-user-select:all;line-height:1.5
+}
+.idx{display:flex;flex-direction:column;gap:8px}
+.idx-item{
+  background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 16px;
+  display:flex;justify-content:space-between;gap:12px;align-items:center
+}
+.idx-item:hover{border-color:var(--accent)}
+.idx-date{font-weight:600}
+.idx-count{font-size:12.5px;color:var(--muted)}
+@media (max-width:480px){
+  h1{font-size:21px} header{padding:26px 0 22px}
+  .card{padding:14px} .title{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand">林朔集团</div>
+  <h1>科技前沿每日简报</h1>
+  <div class="sub">每日 12:00 自动生成 · 汇聚 7 家科技媒体 · 通俗解读</div>
+</div></header>
+<main class="wrap">
+  <div class="meta-bar">
+    <span class="pill">2026年12月17日 14:00</span>
+    <span class="pill">20 条精选</span>
+    <span class="pill">近 24 小时</span>
+    <span class="pill">摘要(兜底)</span>
+    
+  </div>
+  <div class="tip">📱 手机端如点击标题无反应，可长按链接选择「在浏览器打开」，或参考页尾的纯文本链接。</div>
+  <div class="list">
+      <article class="card" id="card-1">
+        <div class="card-top"><div class="rank">1</div><h2 class="title"><a href="https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">继 OpenAI 之后，Google 也押注决策型 AI 模型</a></h2></div>
+        <div class="summary">继 OpenAI 之后，Google 也押注决策型 AI 模型</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 21:00</span><a class="plain" href="https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&amp;utm_medium=article</div>
+      </article>
+      <article class="card" id="card-2">
+        <div class="card-top"><div class="rank">2</div><h2 class="title"><a href="https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅</a></h2></div>
+        <div class="summary">re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 20:39</span><a class="plain" href="https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&amp;utm_medium=article</div>
+      </article>
+      <article class="card" id="card-3">
+        <div class="card-top"><div class="rank">3</div><h2 class="title"><a href="https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决</a></h2></div>
+        <div class="summary">训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 20:00</span><a class="plain" href="https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&amp;utm_medium=article</div>
+      </article>
+      <article class="card" id="card-4">
+        <div class="card-top"><div class="rank">4</div><h2 class="title"><a href="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作</a></h2></div>
+        <div class="summary">腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 19:56</span><a class="plain" href="https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article</div>
+      </article>
+      <article class="card" id="card-5">
+        <div class="card-top"><div class="rank">5</div><h2 class="title"><a href="https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次</a></h2></div>
+        <div class="summary">24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 18:36</span><a class="plain" href="https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article</div>
+      </article>
+      <article class="card" id="card-6">
+        <div class="card-top"><div class="rank">6</div><h2 class="title"><a href="https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</a></h2></div>
+        <div class="summary">OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 18:26</span><a class="plain" href="https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-7">
+        <div class="card-top"><div class="rank">7</div><h2 class="title"><a href="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</a></h2></div>
+        <div class="summary">4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 18:10</span><a class="plain" href="https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-8">
+        <div class="card-top"><div class="rank">8</div><h2 class="title"><a href="https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则</a></h2></div>
+        <div class="summary">AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 18:00</span><a class="plain" href="https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-9">
+        <div class="card-top"><div class="rank">9</div><h2 class="title"><a href="https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">TGR：腾讯新一代生成式推荐系统探索｜AICon北京</a></h2></div>
+        <div class="summary">TGR：腾讯新一代生成式推荐系统探索｜AICon北京</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-17 18:00</span><a class="plain" href="https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-10">
+        <div class="card-top"><div class="rank">10</div><h2 class="title"><a href="https://www.ithome.com/1/043/340.htm" target="_self" rel="noopener noreferrer">约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline</a></h2></div>
+        <div class="summary">科技媒体 The Information 今天（12 月 17 日）发布博文…</div>
+        <div class="foot"><span class="badge">IT之家</span><span class="tag">12-17 13:23</span><a class="plain" href="https://www.ithome.com/1/043/340.htm" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-11">
+        <div class="card-top"><div class="rank">11</div><h2 class="title"><a href="https://www.ithome.com/1/043/332.htm" target="_self" rel="noopener noreferrer">三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应</a></h2></div>
+        <div class="summary">三星公布了其在 AI 与通用内存领域的规划，确认将在 2030 年前推出 DDR6 与 LPDDR7，并介绍了 HBM5 内存及各类定制化设计方案</div>
+        <div class="foot"><span class="badge">IT之家</span><span class="tag">12-17 12:21</span><a class="plain" href="https://www.ithome.com/1/043/332.htm" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-12">
+        <div class="card-top"><div class="rank">12</div><h2 class="title"><a href="https://www.ithome.com/1/043/329.htm" target="_self" rel="noopener noreferrer">影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频</a></h2></div>
+        <div class="summary">科技媒体 Wccftech 昨日（12 月 16 日）发布博文，报道称开发者 Xusheng Li 借助 AI 工具…</div>
+        <div class="foot"><span class="badge">IT之家</span><span class="tag">12-17 11:56</span><a class="plain" href="https://www.ithome.com/1/043/329.htm" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-13">
+        <div class="card-top"><div class="rank">13</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/" target="_self" rel="noopener noreferrer">OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！</a></h2></div>
+        <div class="summary">就在今天凌晨，OpenAI首颗自研芯片Jalapeño第一次上考场，每瓦性能最高冲到英伟达最新旗舰Vera Rubin NVL72的17倍</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-17 08:04</span><a class="plain" href="https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-14">
+        <div class="card-top"><div class="rank">14</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/17/other/admin/128184/%e7%bc%85%e6%80%80%e4%b8%ad%e5%9b%bdai%e5%85%88%e9%a9%b1%ef%bc%81%e6%b1%a4%e6%99%93%e9%b8%a5%e9%80%9d%e4%b8%963%e5%91%a8%e5%b9%b4%ef%bc%8c48%e5%b2%81%e7%9a%84%e5%be%90%e4%b8%80%e5%8d%8e%e4%b9%9f/" target="_self" rel="noopener noreferrer">缅怀中国AI先驱！汤晓鸥逝世3周年，48岁的徐一华也走了</a></h2></div>
+        <div class="summary">天准科技创始人、原董事长徐一华于 2026 年 12 月 15 日在上海病逝，享年 48 岁</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-17 08:03</span><a class="plain" href="https://aiera.com.cn/2026/12/17/other/admin/128184/%e7%bc%85%e6%80%80%e4%b8%ad%e5%9b%bdai%e5%85%88%e9%a9%b1%ef%bc%81%e6%b1%a4%e6%99%93%e9%b8%a5%e9%80%9d%e4%b8%963%e5%91%a8%e5%b9%b4%ef%bc%8c48%e5%b2%81%e7%9a%84%e5%be%90%e4%b8%80%e5%8d%8e%e4%b9%9f/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-15">
+        <div class="card-top"><div class="rank">15</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/" target="_self" rel="noopener noreferrer">ChatGPT Skydive月费500刀只够用2.7小时？国产开源2B把全模态交互塞进百元开发板</a></h2></div>
+        <div class="summary">当大模型行业不断探索智能的能力上限时，边缘瞬智试图突破实时智能的算力下限</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-17 08:03</span><a class="plain" href="https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-16">
+        <div class="card-top"><div class="rank">16</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/17/other/admin/128149/minimax-m4%e6%88%90%e5%9b%bd%e4%ba%a7ai%e6%96%b0%e9%a1%b6%e6%b5%81%ef%bc%81%e8%ae%ba%e6%96%87%e8%87%aa%e6%9b%9d%e6%a0%b8%e5%bf%83%e6%9c%ba%e5%af%86%ef%bc%9a%e5%85%a8%e6%9e%b6%e6%9e%84%e7%aa%81/" target="_self" rel="noopener noreferrer">MiniMax M4成国产AI新顶流！论文自曝核心机密：全架构突破算力显存限制</a></h2></div>
+        <div class="summary">最近，AI圈被MiniMax刚刚发布的M4刷屏了</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-17 08:03</span><a class="plain" href="https://aiera.com.cn/2026/12/17/other/admin/128149/minimax-m4%e6%88%90%e5%9b%bd%e4%ba%a7ai%e6%96%b0%e9%a1%b6%e6%b5%81%ef%bc%81%e8%ae%ba%e6%96%87%e8%87%aa%e6%9b%9d%e6%a0%b8%e5%bf%83%e6%9c%ba%e5%af%86%ef%bc%9a%e5%85%a8%e6%9e%b6%e6%9e%84%e7%aa%81/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-17">
+        <div class="card-top"><div class="rank">17</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/17/other/admin/128080/agent%e5%a4%a7%e6%88%98%ef%bc%8c%e8%b1%86%e5%8c%85%e5%b7%a5%e4%bd%9c%e8%b7%91%e5%88%b0%e4%ba%86%e5%89%8d%e9%9d%a2%ef%bc%81%e6%97%a5%e6%b4%bb%e7%a0%b4%e5%8d%83%e4%b8%87%ef%bc%8carr%e8%b6%8565%e4%ba%bf/" target="_self" rel="noopener noreferrer">Agent大战，豆包工作跑到了前面！日活破千万，ARR超65亿元</a></h2></div>
+        <div class="summary">对着电脑说句话，光标就在剪辑软件里自己飞奔；随口交代完任务锁上屏，AI自己留在后台接着干</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-17 08:01</span><a class="plain" href="https://aiera.com.cn/2026/12/17/other/admin/128080/agent%e5%a4%a7%e6%88%98%ef%bc%8c%e8%b1%86%e5%8c%85%e5%b7%a5%e4%bd%9c%e8%b7%91%e5%88%b0%e4%ba%86%e5%89%8d%e9%9d%a2%ef%bc%81%e6%97%a5%e6%b4%bb%e7%a0%b4%e5%8d%83%e4%b8%87%ef%bc%8carr%e8%b6%8565%e4%ba%bf/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-18">
+        <div class="card-top"><div class="rank">18</div><h2 class="title"><a href="https://www.stdaily.com/web/gdxw/2026-12/17/content_631497.html" target="_self" rel="noopener noreferrer">北京经开区规划到2030年智能算力总量达到10万P</a></h2></div>
+        <div class="summary">记者12月15日从北京经济技术开发区（以下简称“北京经开区”，又称“北京亦庄”）获悉，“十五五”期间…</div>
+        <div class="foot"><span class="badge">中国科技网</span><span class="tag">12-17</span><a class="plain" href="https://www.stdaily.com/web/gdxw/2026-12/17/content_631497.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-19">
+        <div class="card-top"><div class="rank">19</div><h2 class="title"><a href="https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？</a></h2></div>
+        <div class="summary">从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-16 22:17</span><a class="plain" href="https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-20">
+        <div class="card-top"><div class="rank">20</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/16/other/admin/128054/%e7%81%ab%e5%b1%b1%e5%bc%95%e6%93%8e%e5%8f%91%e5%b8%83%e8%b1%86%e5%8c%85%e5%ba%a7%e8%88%b1%e5%8a%a9%e6%89%8b%e5%8f%8c%e6%93%8e%e7%89%88%ef%bc%8c%e4%b8%8eaiva%e8%81%94%e5%90%88%e9%a6%96%e5%8f%91ai/" target="_self" rel="noopener noreferrer">火山引擎发布豆包座舱助手双擎版，与AIVA联合首发AI座舱新体验</a></h2></div>
+        <div class="summary">12月16日，2026火山引擎FORCE原动力大会在上海举行</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-16 18:44</span><a class="plain" href="https://aiera.com.cn/2026/12/16/other/admin/128054/%e7%81%ab%e5%b1%b1%e5%bc%95%e6%93%8e%e5%8f%91%e5%b8%83%e8%b1%86%e5%8c%85%e5%ba%a7%e8%88%b1%e5%8a%a9%e6%89%8b%e5%8f%8c%e6%93%8e%e7%89%88%ef%bc%8c%e4%b8%8eaiva%e8%81%94%e5%90%88%e9%a6%96%e5%8f%91ai/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+  </div>
+  <div class="sources">本次采集成功：IT之家、InfoQ中文、中国科技网、新智元、科技行者、至顶网、量子位</div>
+  <footer>本简报由自动化流水线生成，内容版权归原媒体所有，仅供内部参考。<br>生成时间 2026-12-17 14:00:02 · 耗时 3.8s</footer>
+</main>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var inbox = /MicroMessenger|wxwork|QQ\//i.test(ua);
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[target="_self"]') : null;
+    if (!a) { return; }
+    if (a.classList.contains('idx-item')) { return; }
+    if (inbox) { return; }                 // 内置浏览器：走同窗口跳转，最稳
+    e.preventDefault();                    // 普通浏览器：尽量新开标签
+    var w = null;
+    try { w = window.open(a.href, '_blank'); } catch (err) { w = null; }
+    if (!w || w.closed || typeof w.closed === 'undefined') {
+      window.location.href = a.href;
+    }
+  }, true);
+})();
+</script>
+
+</body>
+</html>
