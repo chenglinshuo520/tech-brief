@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>科技前沿每日简报 · 2026-12-21</title>
+<style>
+:root{
+  --bg:#f5f7fa; --card:#ffffff; --text:#1f2937; --muted:#6b7280;
+  --accent:#1a73e8; --border:#e5e7eb; --badge:#eef2ff; --badge-text:#4338ca;
+  --tagbg:#f3f4f6; --shadow:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1115; --card:#181b21; --text:#e5e7eb; --muted:#9ca3af;
+         --border:#272b33; --badge:#1e2333; --badge-text:#a5b4fc;
+         --tagbg:#232830; --shadow:0 1px 3px rgba(0,0,0,.5); }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text); line-height:1.7;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei",sans-serif;
+  padding:0 0 48px; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{
+  background:linear-gradient(135deg,var(--accent) 0%,#6366f1 100%);
+  color:#fff;padding:34px 0 28px;margin-bottom:22px;
+}
+header .wrap{display:flex;flex-direction:column;gap:6px}
+.brand{font-size:13px;letter-spacing:.14em;opacity:.9;text-transform:uppercase}
+h1{font-size:26px;font-weight:700;letter-spacing:-.01em}
+.sub{font-size:14px;opacity:.92}
+.meta-bar{
+  display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+  font-size:13px;color:var(--muted);margin-bottom:18px
+}
+.pill{background:var(--tagbg);border-radius:999px;padding:4px 11px;font-size:12px}
+.pill.warn{background:#fef3c7;color:#92400e}
+@media (prefers-color-scheme: dark){ .pill.warn{background:#3b2f10;color:#fcd34d} }
+.list{display:flex;flex-direction:column;gap:12px}
+.card{
+  background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:16px 18px;box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent)}
+.card-top{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+.rank{
+  flex:0 0 auto;width:24px;height:24px;border-radius:7px;background:var(--accent);color:#fff;
+  font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  margin-top:2px
+}
+.title{font-size:16.5px;font-weight:600;line-height:1.5;flex:1}
+.title a{color:inherit;text-decoration:none}
+.title a:hover{color:var(--accent);text-decoration:underline}
+.summary{color:var(--text);font-size:14.5px;opacity:.92;margin:2px 0 10px}
+.foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--muted)}
+.badge{background:var(--badge);color:var(--badge-text);border-radius:6px;padding:2px 8px;font-weight:600}
+.tag{background:var(--tagbg);border-radius:6px;padding:2px 8px}
+footer{
+  margin-top:32px;padding-top:18px;border-top:1px solid var(--border);
+  font-size:12.5px;color:var(--muted);text-align:center
+}
+.empty{text-align:center;padding:40px 0;color:var(--muted)}
+.sources{font-size:12.5px;color:var(--muted);margin-top:6px}
+.sources .fail{color:#b91c1c}
+@media (prefers-color-scheme: dark){ .sources .fail{color:#f87171} }
+a.plain{color:var(--accent);text-decoration:none}
+a.plain:hover{text-decoration:underline}
+a{color:inherit;text-decoration:none}
+.tip{
+  background:var(--card);border:1px dashed var(--border);border-radius:10px;
+  padding:10px 14px;font-size:12.5px;color:var(--muted);margin-bottom:14px
+}
+.purl{
+  margin-top:8px;font-size:11.5px;color:var(--muted);word-break:break-all;
+  background:var(--tagbg);border-radius:6px;padding:6px 8px;user-select:all;
+  -webkit-user-select:all;line-height:1.5
+}
+.idx{display:flex;flex-direction:column;gap:8px}
+.idx-item{
+  background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 16px;
+  display:flex;justify-content:space-between;gap:12px;align-items:center
+}
+.idx-item:hover{border-color:var(--accent)}
+.idx-date{font-weight:600}
+.idx-count{font-size:12.5px;color:var(--muted)}
+@media (max-width:480px){
+  h1{font-size:21px} header{padding:26px 0 22px}
+  .card{padding:14px} .title{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand">林朔集团</div>
+  <h1>科技前沿每日简报</h1>
+  <div class="sub">每日 12:00 自动生成 · 汇聚 7 家科技媒体 · 通俗解读</div>
+</div></header>
+<main class="wrap">
+  <div class="meta-bar">
+    <span class="pill">2026年12月21日 12:00</span>
+    <span class="pill">20 条精选</span>
+    <span class="pill">近 24 小时</span>
+    <span class="pill">摘要(兜底)</span>
+    
+  </div>
+  <div class="tip">📱 手机端如点击标题无反应，可长按链接选择「在浏览器打开」，或参考页尾的纯文本链接。</div>
+  <div class="list">
+      <article class="card" id="card-1">
+        <div class="card-top"><div class="rank">1</div><h2 class="title"><a href="https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码</a></h2></div>
+        <div class="summary">前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-21 17:55</span><a class="plain" href="https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&amp;utm_medium=article</div>
+      </article>
+      <article class="card" id="card-2">
+        <div class="card-top"><div class="rank">2</div><h2 class="title"><a href="https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？</a></h2></div>
+        <div class="summary">DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-21 17:49</span><a class="plain" href="https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8?utm_source=rss&amp;utm_medium=article</div>
+      </article>
+      <article class="card" id="card-3">
+        <div class="card-top"><div class="rank">3</div><h2 class="title"><a href="https://www.ithome.com/1/044/926.htm" target="_self" rel="noopener noreferrer">荣耀推出 Play 11m 手机：骁龙 4 Gen 4 + 6G + 128G 售 2199 元</a></h2></div>
+        <div class="summary">荣耀现已在官网上架 Play 11m 手机（点此访问），该机采用高通骁龙 4 Gen 4 处理器，匹配 7500mAh 电池，定价为 2199 元</div>
+        <div class="foot"><span class="badge">IT之家</span><span class="tag">12-21 11:01</span><a class="plain" href="https://www.ithome.com/1/044/926.htm" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://www.ithome.com/1/044/926.htm</div>
+      </article>
+      <article class="card" id="card-4">
+        <div class="card-top"><div class="rank">4</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/21/other/admin/128668/%e7%aa%81%e5%8f%91%ef%bc%81anthropic%e5%85%a8%e9%9d%a2%e7%a6%81%e6%ad%a2%e4%b8%8b%e4%b8%80%e4%bb%a3claude%e5%a4%a7%e6%a8%a1%e5%9e%8b%e9%a2%84%e8%ae%ad%e7%bb%83%e7%a0%94%e5%8f%91/" target="_self" rel="noopener noreferrer">突发！Anthropic全面禁止下一代Claude大模型预训练研发</a></h2></div>
+        <div class="summary">联创Sam McCandlish亲自下场发文：从下一代Claude Opus开始，全面封杀所有人用大模型做预训练研究</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-21 08:03</span><a class="plain" href="https://aiera.com.cn/2026/12/21/other/admin/128668/%e7%aa%81%e5%8f%91%ef%bc%81anthropic%e5%85%a8%e9%9d%a2%e7%a6%81%e6%ad%a2%e4%b8%8b%e4%b8%80%e4%bb%a3claude%e5%a4%a7%e6%a8%a1%e5%9e%8b%e9%a2%84%e8%ae%ad%e7%bb%83%e7%a0%94%e5%8f%91/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://aiera.com.cn/2026/12/21/other/admin/128668/%e7%aa%81%e5%8f%91%ef%bc%81anthropic%e5%85%a8%e9%9d%a2%e7%a6%81%e6%ad%a2%e4%b8%8b%e4%b8%80%e4%bb%a3claude%e5%a4%a7%e6%a8%a1%e5%9e%8b%e9%a2%84%e8%ae%ad%e7%bb%83%e7%a0%94%e5%8f%91/</div>
+      </article>
+      <article class="card" id="card-5">
+        <div class="card-top"><div class="rank">5</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/21/other/admin/128637/2027%e5%b9%b4ai%e5%8a%a0%e9%80%9f10%e5%80%8d%ef%bc%8c99%e4%ba%ba%e7%b1%bb%e8%bf%98%e6%b4%bb%e5%9c%a8%e8%bf%87%e5%8e%bb%ef%bc%81%e9%a9%ac%e6%96%af%e5%85%8b%e6%9d%8e%e9%a3%9e%e9%a3%9e%e5%8a%9b%e8%bd%ac/" target="_self" rel="noopener noreferrer">2027年AI加速10倍，99%人类还活在过去！马斯克李飞飞力转</a></h2></div>
+        <div class="summary">同时押注OpenAI、Anthropic的硅谷顶级投资人Elad Gil，发表了一篇题为「2027年，AI十倍加速」的文章</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-21 08:02</span><a class="plain" href="https://aiera.com.cn/2026/12/21/other/admin/128637/2027%e5%b9%b4ai%e5%8a%a0%e9%80%9f10%e5%80%8d%ef%bc%8c99%e4%ba%ba%e7%b1%bb%e8%bf%98%e6%b4%bb%e5%9c%a8%e8%bf%87%e5%8e%bb%ef%bc%81%e9%a9%ac%e6%96%af%e5%85%8b%e6%9d%8e%e9%a3%9e%e9%a3%9e%e5%8a%9b%e8%bd%ac/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+        <div class="purl">链接：https://aiera.com.cn/2026/12/21/other/admin/128637/2027%e5%b9%b4ai%e5%8a%a0%e9%80%9f10%e5%80%8d%ef%bc%8c99%e4%ba%ba%e7%b1%bb%e8%bf%98%e6%b4%bb%e5%9c%a8%e8%bf%87%e5%8e%bb%ef%bc%81%e9%a9%ac%e6%96%af%e5%85%8b%e6%9d%8e%e9%a3%9e%e9%a3%9e%e5%8a%9b%e8%bd%ac/</div>
+      </article>
+      <article class="card" id="card-6">
+        <div class="card-top"><div class="rank">6</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/21/other/admin/128619/dario%e8%ae%bf%e8%b0%88%e8%87%aa%e6%9b%9d%ef%bc%9a%e6%88%91%e8%84%91%e5%ad%90%e9%87%8c%e7%9a%84claude%ef%bc%8c%e6%98%af%e4%b8%80%e5%8f%aa%e9%87%91%e6%af%9b/" target="_self" rel="noopener noreferrer">Dario访谈自曝：我脑子里的Claude，是一只金毛</a></h2></div>
+        <div class="summary">最近，Anthropic更新了用户政策，明确规定：禁止对模型进行「持续且不必要的辱骂或残忍行为」</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-21 08:02</span><a class="plain" href="https://aiera.com.cn/2026/12/21/other/admin/128619/dario%e8%ae%bf%e8%b0%88%e8%87%aa%e6%9b%9d%ef%bc%9a%e6%88%91%e8%84%91%e5%ad%90%e9%87%8c%e7%9a%84claude%ef%bc%8c%e6%98%af%e4%b8%80%e5%8f%aa%e9%87%91%e6%af%9b/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-7">
+        <div class="card-top"><div class="rank">7</div><h2 class="title"><a href="https://aiera.com.cn/2026/12/21/other/admin/128604/%e5%a4%aa%e6%83%8a%e8%89%b3%ef%bc%81%e5%9b%bd%e6%b0%91agent%e6%9d%80%e8%bf%9bai%e5%8a%9e%e5%85%ac%e5%9b%9b%e5%bc%ba%ef%bc%9a%e8%b0%83%e7%94%a8%e5%8e%9f%e7%94%9fcli%ef%bc%8c%e8%ae%a9ai%e9%95%bf/" target="_self" rel="noopener noreferrer">太惊艳！国民Agent杀进AI办公四强：调用原生CLI，让AI长出Office</a></h2></div>
+        <div class="summary">明明记得今年忙得脚不沾地，可真要落到纸面上，脑子里只剩一句话：我这一年到底干了啥</div>
+        <div class="foot"><span class="badge">新智元</span><span class="tag">12-21 08:01</span><a class="plain" href="https://aiera.com.cn/2026/12/21/other/admin/128604/%e5%a4%aa%e6%83%8a%e8%89%b3%ef%bc%81%e5%9b%bd%e6%b0%91agent%e6%9d%80%e8%bf%9bai%e5%8a%9e%e5%85%ac%e5%9b%9b%e5%bc%ba%ef%bc%9a%e8%b0%83%e7%94%a8%e5%8e%9f%e7%94%9fcli%ef%bc%8c%e8%ae%a9ai%e9%95%bf/" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-8">
+        <div class="card-top"><div class="rank">8</div><h2 class="title"><a href="https://www.stdaily.com/web/gdxw/2026-12/21/content_633334.html" target="_self" rel="noopener noreferrer">山东即墨：机器人竞赛点亮科技梦想</a></h2></div>
+        <div class="summary">12月20日，山东省青岛市即墨区“科创工匠杯”中小学生机器人大赛在即墨区第二中学举行…</div>
+        <div class="foot"><span class="badge">中国科技网</span><span class="tag">12-21</span><a class="plain" href="https://www.stdaily.com/web/gdxw/2026-12/21/content_633334.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-9">
+        <div class="card-top"><div class="rank">9</div><h2 class="title"><a href="https://www.stdaily.com/web/gdxw/2026-12/21/content_633328.html" target="_self" rel="noopener noreferrer">人工基因回路FAST拓展肿瘤治疗思路——让“忙中出错”的癌细胞“消灭”自己</a></h2></div>
+        <div class="summary">近年来，人类应对癌症的手段越来越多，比如靶向治疗、免疫治疗，但肿瘤异质性、耐药和复发仍给癌症治疗带来巨大挑战</div>
+        <div class="foot"><span class="badge">中国科技网</span><span class="tag">12-21</span><a class="plain" href="https://www.stdaily.com/web/gdxw/2026-12/21/content_633328.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-10">
+        <div class="card-top"><div class="rank">10</div><h2 class="title"><a href="https://www.stdaily.com/web/gdxw/2026-12/21/content_633329.html" target="_self" rel="noopener noreferrer">四城各展其长，共育机器人全产业链——“国家人工智能应用中试基地观察”系列报道之三</a></h2></div>
+        <div class="summary">编者按 近日，工业和信息化部发布2026年国家先进制造业集群名单，提出要“支持优势领域率先打造一批有国际影响力的先进制造业集群…</div>
+        <div class="foot"><span class="badge">中国科技网</span><span class="tag">12-21</span><a class="plain" href="https://www.stdaily.com/web/gdxw/2026-12/21/content_633329.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-11">
+        <div class="card-top"><div class="rank">11</div><h2 class="title"><a href="https://www.zhiding.cn/news/2026/1221/3210549.shtml" target="_self" rel="noopener noreferrer">Kubernetes v1.38支持GPU分配与动态Pod</a></h2></div>
+        <div class="summary">Kubernetes v1.38新增69项增强功能，GPU分区资源分配（DRA）及Pod级资源管理升至稳定版，动态Pod功能允许向运行中的Pod添加或移除容器…</div>
+        <div class="foot"><span class="badge">至顶网</span><span class="tag">12-21</span><a class="plain" href="https://www.zhiding.cn/news/2026/1221/3210549.shtml" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-12">
+        <div class="card-top"><div class="rank">12</div><h2 class="title"><a href="https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界</a></h2></div>
+        <div class="summary">AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界</div>
+        <div class="foot"><span class="badge">InfoQ中文</span><span class="tag">12-20 23:33</span><a class="plain" href="https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&amp;utm_medium=article" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-13">
+        <div class="card-top"><div class="rank">13</div><h2 class="title"><a href="https://www.qbitai.com/2026/12/518200.html" target="_self" rel="noopener noreferrer">端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027</a></h2></div>
+        <div class="summary">模型与硬件的协同边界，正在被重新定义</div>
+        <div class="foot"><span class="badge">量子位</span><span class="tag">12-20 21:21</span><a class="plain" href="https://www.qbitai.com/2026/12/518200.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-14">
+        <div class="card-top"><div class="rank">14</div><h2 class="title"><a href="https://www.qbitai.com/2026/12/518186.html" target="_self" rel="noopener noreferrer">华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</a></h2></div>
+        <div class="summary">从算得更少转向硬件代价最小</div>
+        <div class="foot"><span class="badge">量子位</span><span class="tag">12-20 21:10</span><a class="plain" href="https://www.qbitai.com/2026/12/518186.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-15">
+        <div class="card-top"><div class="rank">15</div><h2 class="title"><a href="https://www.qbitai.com/2026/12/518072.html" target="_self" rel="noopener noreferrer">乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车</a></h2></div>
+        <div class="summary">俄罗斯方块专治顶级AI</div>
+        <div class="foot"><span class="badge">量子位</span><span class="tag">12-20 20:53</span><a class="plain" href="https://www.qbitai.com/2026/12/518072.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-16">
+        <div class="card-top"><div class="rank">16</div><h2 class="title"><a href="https://www.qbitai.com/2026/12/518024.html" target="_self" rel="noopener noreferrer">马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速</a></h2></div>
+        <div class="summary">按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员</div>
+        <div class="foot"><span class="badge">量子位</span><span class="tag">12-20 20:47</span><a class="plain" href="https://www.qbitai.com/2026/12/518024.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-17">
+        <div class="card-top"><div class="rank">17</div><h2 class="title"><a href="https://www.qbitai.com/2026/12/518027.html" target="_self" rel="noopener noreferrer">多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</a></h2></div>
+        <div class="summary">科学大模型正在突破人类感知极限</div>
+        <div class="foot"><span class="badge">量子位</span><span class="tag">12-20 17:23</span><a class="plain" href="https://www.qbitai.com/2026/12/518027.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-18">
+        <div class="card-top"><div class="rank">18</div><h2 class="title"><a href="https://www.qbitai.com/2026/12/518022.html" target="_self" rel="noopener noreferrer">论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得</a></h2></div>
+        <div class="summary">还在被写论文折磨的朋友，速速带上自家Agent来偷师</div>
+        <div class="foot"><span class="badge">量子位</span><span class="tag">12-20 15:11</span><a class="plain" href="https://www.qbitai.com/2026/12/518022.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-19">
+        <div class="card-top"><div class="rank">19</div><h2 class="title"><a href="https://www.qbitai.com/2026/12/518015.html" target="_self" rel="noopener noreferrer">从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</a></h2></div>
+        <div class="summary">优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制</div>
+        <div class="foot"><span class="badge">量子位</span><span class="tag">12-20 15:04</span><a class="plain" href="https://www.qbitai.com/2026/12/518015.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+      <article class="card" id="card-20">
+        <div class="card-top"><div class="rank">20</div><h2 class="title"><a href="https://www.qbitai.com/2026/12/518018.html" target="_self" rel="noopener noreferrer">A社对外限速对内放行，下一代Opus不许外人用于大模型预训练</a></h2></div>
+        <div class="summary">A社禁止外人用Claude研究预训练，自家模型却不受限</div>
+        <div class="foot"><span class="badge">量子位</span><span class="tag">12-20 15:02</span><a class="plain" href="https://www.qbitai.com/2026/12/518018.html" target="_self" rel="noopener noreferrer">阅读原文 →</a></div>
+      </article>
+  </div>
+  <div class="sources">本次采集成功：IT之家、InfoQ中文、中国科技网、新智元、科技行者、至顶网、量子位</div>
+  <footer>本简报由自动化流水线生成，内容版权归原媒体所有，仅供内部参考。<br>生成时间 2026-12-21 12:00:02 · 耗时 3.6s</footer>
+</main>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var inbox = /MicroMessenger|wxwork|QQ\//i.test(ua);
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[target="_self"]') : null;
+    if (!a) { return; }
+    if (a.classList.contains('idx-item')) { return; }
+    if (inbox) { return; }                 // 内置浏览器：走同窗口跳转，最稳
+    e.preventDefault();                    // 普通浏览器：尽量新开标签
+    var w = null;
+    try { w = window.open(a.href, '_blank'); } catch (err) { w = null; }
+    if (!w || w.closed || typeof w.closed === 'undefined') {
+      window.location.href = a.href;
+    }
+  }, true);
+})();
+</script>
+
+</body>
+</html>
